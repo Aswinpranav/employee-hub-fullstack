@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(-45deg, #1e3c72, #2a5298, #ff6a00, #ee0979);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: white;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Live Wallpaper Animation Gradient */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Glassmorphism effect for all main elements */
+.card, .list-group-item, .jumbotron {
+  background: rgba(255, 255, 255, 0.1) !important;
+  backdrop-filter: blur(5px) !important;
+  -webkit-backdrop-filter: blur(5px) !important;
+  border-radius: 20px !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3) !important;
+  color: white !important;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+/* Transparent Glass Tables */
+table {
+  color: white !important;
+}
+table th, table td, table tr {
+  background-color: transparent !important;
+  border-bottom-color: rgba(255,255,255,0.1) !important;
+  color: white !important;
+}
+
+.card:hover, .list-group-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px 0 rgba(0, 0, 0, 0.5) !important;
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Modern Inputs */
+input.form-control, textarea.form-control {
+  background: rgba(255, 255, 255, 0.15) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  color: white !important;
+  border-radius: 12px !important;
+  padding: 12px;
+  transition: all 0.3s ease;
+}
+
+input.form-control:focus, textarea.form-control:focus {
+  background: rgba(255, 255, 255, 0.25) !important;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.4) !important;
+  outline: none;
+  transform: scale(1.02);
+}
+
+input.form-control::placeholder, textarea.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Vibrant Buttons with hover effects */
+.btn {
+  border-radius: 10px !important;
+  transition: all 0.3s ease !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600 !important;
+  border: none !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-success { background: linear-gradient(45deg, #11998e, #38ef7d) !important; }
+.btn-warning { background: linear-gradient(45deg, #f2994a, #f2c94c) !important; color: #333 !important;}
+.btn-danger { background: linear-gradient(45deg, #cb2d3e, #ef473a) !important; }
+.btn-primary { background: linear-gradient(45deg, #4facfe, #00f2fe) !important; }
+
+.btn:hover {
+  transform: scale(1.07) translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3) !important;
+  filter: brightness(1.1);
+}
+
+/* Titles and Text */
+h1, h2, h3, h4, h5, h6 {
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+  font-weight: 700;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
